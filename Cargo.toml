@@ -1,0 +1,15 @@
+[package]
+name = "stark-ntt-bench"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rayon = "1.11"
+
+[dev-dependencies]
+criterion = "0.7"
+rand = "0.9"
+
+[[bench]]
+name = "ntt_bench"
+harness = false
